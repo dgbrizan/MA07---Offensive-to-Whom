@@ -1,1 +1,3 @@
-# MA07---Offensive-to-Whom
+# MA07 - Offensive-to-Whom
+
+Details on Canvas.
